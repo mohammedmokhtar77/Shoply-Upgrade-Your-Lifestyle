@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoply — Products</title>
+    <meta name="description" content="Shoply – Discover the best products with exclusive offers and discounts.">
+    <!-- Normalize -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+</head>
+
+<body>
+     <header>
+        <div class="container header_container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                Sh<span>o</span>ply.
+            </a>
+            <!-- Navbar -->
+            <nav>
+                <a href="index.html" class="nav_link">Home</a>
+                <a href="products.html" class="nav_link active">Products</a>
+                <a href="index.html#categories" class="nav_link">Categories</a>
+                <a href="#about" class="nav_link">About</a>
+            </nav>
+            <!-- Header Icons -->
+            <div class="header_icons">
+                <!-- Search -->
+                <form action="#" class="search_form">
+                    <input
+                    type="text"
+                    placeholder="Search Products..."
+                    class="search_input"
+                    required>
+                    <button type="submit" class="search_btn">
+                        <i class="fa-solid fa-search"></i>
+                    </button>
+                </form>
+                <!-- Cart -->
+                <a href="cart.html" class="cart_btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>0</span>
+                </a>
+                <!-- Theme Toggle -->
+                <button type="button" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <a href="login.html" class="login_btn">Login <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+            <!-- Hamburger Trigger -->
+            <button type="button" id="hamburger-btn" class="hamburger-btn" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+<main>
+    <section class="products-page-section" style="padding: 4rem 0;">
+        <div class="container products-page">
+            <div class="products_header" style="width: 100%; grid-column: 1 / -1;">
+                <h2>All Products</h2>
+            </div>
+            <aside class="products_sidebar">
+                <div class="filter_area">
+                    <h3>Filters</h3>
+                    
+                    <div class="filter_header">
+                        <h4>Categories</h4>
+                        <div class="filter_item">
+                            <label class="filter-checkbox"><input type="checkbox" name="category" value="All" checked> All</label>
+                            <label class="filter-checkbox"><input type="checkbox" name="category" value="Electronics"> Electronics</label>
+                            <label class="filter-checkbox"><input type="checkbox" name="category" value="Fashion"> Fashion</label>
+                            <label class="filter-checkbox"><input type="checkbox" name="category" value="Home & Kitchen"> Home & Kitchen</label>
+                            <label class="filter-checkbox"><input type="checkbox" name="category" value="Beauty"> Beauty</label>
+                            <label class="filter-checkbox"><input type="checkbox" name="category" value="Sports"> Sports</label>
+                        </div>
+                    </div>
+                    <div class="filter_header">
+                        <h4>Price</h4>
+                        <div class="filter_item">
+                            <label for="price-value">Up to: <span class="max-price">$500</span></label>
+                            <input type="range" min="0" max="500" value="500" id="price-value" step="10">
+                        </div>
+                    </div>
+                    <div class="filter_header">
+                        <h4>Rating</h4>
+                        <div class="filter_item">
+                            <label for="rating-range" class="rating-value">Any Rating</label>
+                            <input type="range" min="0" max="5" value="0" id="rating-range" step="1">
+                        </div>
+                    </div>
+                    <div class="clear_filter">
+                        <button>Clear Filters</button>
+                    </div>
+                </div>
+            </aside>
+            <div class="products_grid" id="all-products-grid"></div>
+            <div class="pagination">
+                <span class="prev" id="prev-btn">&#139;</span>
+                <span class="page-number" id="page-number"></span>
+                <span class="next" id="next-btn">&#155;</span>
+            </div>
+        </div>
+    </section>
+</main>
+
+    <!-- Footer -->
+    <footer id="about">
+        <div class="container footer-container">
+            <!-- Brand -->
+            <div class="footer-brand">
+                <span class="logo">
+                    Sh<span>o</span>ply.
+                </span>
+                <p>
+                    Discover the best products with exclusive
+                    offers and discounts.
+                </p>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h5>Quick Links</h5>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="products.html">Products</a></p>
+                <p><a href="index.html#categories">Categories</a></p>
+                <p><a href="#about">About</a></p>
+            </div>
+            <!-- Support -->
+            <div class="footer-col">
+                <h5>Support</h5>
+                <p><a href="#">FAQ</a></p>
+                <p><a href="#">Shipping</a></p>
+                <p><a href="#">Returns</a></p>
+                <p><a href="#">Contact</a></p>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-col">
+                <h5>Contact Us</h5>
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    123 Street, New York
+                </p>
+                <p>📧 support@shoply.com</p>
+                <p>📞 +1 (800) 123-4567</p>
+            </div>
+        </div>
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shoply. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+    <script src="main.js"></script>
+</body>

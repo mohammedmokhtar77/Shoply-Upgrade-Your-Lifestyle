@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoply — Upgrade Your Lifestyle</title>
+    <meta name="description" content="Shoply – Discover the best products with exclusive offers and discounts.">
+    <!-- Normalize -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+</head>
+<body>
+    <!-- ================= HEADER ================= -->
+    <header>
+        <div class="container header_container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                Sh<span>o</span>ply.
+            </a>
+            <!-- Navbar -->
+            <nav>
+                <a href="index.html" class="nav_link active">Home</a>
+                <a href="products.html" class="nav_link">Products</a>
+                <a href="index.html#categories" class="nav_link">Categories</a>
+                <a href="#about" class="nav_link">About</a>
+            </nav>
+            <!-- Header Icons -->
+            <div class="header_icons">
+                <!-- Search -->
+                <form action="#" class="search_form">
+                    <input
+                    type="text"
+                    placeholder="Search Products..."
+                    class="search_input"
+                    required>
+                    <button type="submit" class="search_btn">
+                        <i class="fa-solid fa-search"></i>
+                    </button>
+                </form>
+                <!-- Cart -->
+                <a href="cart.html" class="cart_btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>0</span>
+                </a>
+                <!-- Theme Toggle -->
+                <button type="button" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <a href="login.html" class="login_btn">Login <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+            <!-- Hamburger Trigger -->
+            <button type="button" id="hamburger-btn" class="hamburger-btn" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <h2 class = "page-title">Checkout</h2>
+            <div class="checkout-layout">
+                <div class="checkout-details">
+                    <div class="shipping-info">
+                        <h3>Shipping Information</h3>
+                        <form action="index.html">
+                            <input type="text" value="" placeholder="Full Name" required>
+                            <input type="email" value="" placeholder="Email Address" required>
+                            <input type="text" value="" placeholder="Address" required>
+                            <input type="text" value="" placeholder="City" required>
+                            <input type="text" value="" placeholder="State" >
+                            <input type="text" value="" placeholder="ZIP Code" >
+                            <input type="text" value="" placeholder="Country" required>
+                            <input type="text" value="" placeholder="Phone Number" required>
+                        </form>
+                        <div class="payment-method">
+                            <h3>Payment Method</h3>
+                            <form action="index.html">
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="" checked>
+                                    <span>💵 Cash on Delivery</span> 
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="">
+                                    <span>💳 Credit Card</span> 
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="">
+                                    <span>🅿️ PayPal</span> 
+                                </label>
+                            </form>
+                        </div>
+                        <button class="place-order-btn">
+                            Place Order
+                        </button>
+                    </div>
+
+                </div>
+                <div class="cart-summary">
+                    <h3 class="">Order Summary</h3>
+                    <div class="cart-summary-content">
+                        <div class="cart-summary-row">
+                            <span>Subtotal</span>
+                            <span>$0</span>
+                        </div>
+                        <div class="cart-summary-row">
+                            <span>Shipping</span>
+                            <span>$0</span>
+                        </div>
+                        <div class="cart-summary-row">
+                            <span>Tax</span>
+                            <span>$0</span>
+                        </div>
+                        <div class="cart-summary-row total">
+                            <span>Total</span>
+                            <span>$0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+        <!-- Footer -->
+    <footer id="about">
+        <div class="container footer-container">
+            <!-- Brand -->
+            <div class="footer-brand">
+                <span class="logo">
+                    Sh<span>o</span>ply.
+                </span>
+                <p>
+                    Discover the best products with exclusive
+                    offers and discounts.
+                </p>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h5>Quick Links</h5>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="products.html">Products</a></p>
+                <p><a href="index.html#categories">Categories</a></p>
+                <p><a href="#about">About</a></p>
+            </div>
+            <!-- Support -->
+            <div class="footer-col">
+                <h5>Support</h5>
+                <p><a href="#">FAQ</a></p>
+                <p><a href="#">Shipping</a></p>
+                <p><a href="#">Returns</a></p>
+                <p><a href="#">Contact</a></p>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-col">
+                <h5>Contact Us</h5>
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    123 Street, New York
+                </p>
+                <p>📧 support@shoply.com</p>
+                <p>📞 +1 (800) 123-4567</p>
+            </div>
+        </div>
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shoply. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+    <script src="main.js"></script>
+</body>

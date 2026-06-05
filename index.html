@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoply — Upgrade Your Lifestyle</title>
+    <meta name="description" content="Shoply – Discover the best products with exclusive offers and discounts.">
+    <!-- Normalize -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+</head>
+<body>
+    <!-- ================= HEADER ================= -->
+    <header>
+        <div class="container header_container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                Sh<span>o</span>ply.
+            </a>
+            <!-- Navbar -->
+            <nav>
+                <a href="index.html" class="nav_link active">Home</a>
+                <a href="products.html" class="nav_link">Products</a>
+                <a href="#categories" class="nav_link">Categories</a>
+                <a href="#about" class="nav_link">About</a>
+            </nav>
+            <!-- Header Icons -->
+            <div class="header_icons">
+                <!-- Search -->
+                <form action="#" class="search_form">
+                    <input
+                    type="text"
+                    placeholder="Search Products..."
+                    class="search_input"
+                    required>
+                    <button type="submit" class="search_btn">
+                        <i class="fa-solid fa-search"></i>
+                    </button>
+                </form>
+                <!-- Cart -->
+                <a href="cart.html" class="cart_btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>0</span>
+                </a>
+                <!-- Theme Toggle -->
+                <button type="button" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <a href="login.html" class="login_btn">Login <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+            <!-- Hamburger Trigger -->
+            <button type="button" id="hamburger-btn" class="hamburger-btn" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <!-- ================= MAIN ================= -->
+    <main>
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="hero">
+            <div class="container hero-container">
+                <!-- Hero Text -->
+                <div class="text" data-aos="fade-right">
+                    <p>SUMMER SALE</p>
+                    <h2>
+                        Upgrade Your <br>
+                        Lifestyle
+                    </h2>
+                    <p>
+                        Discover the best products with exclusive
+                        offers and discounts.
+                    </p>
+                    <a href="products.html" class="shop_btn">
+                        Shop Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="hero_image" data-aos="fade-left">
+                    <img
+                    src="images/Screenshot 2026-06-02 001815.png"
+                    alt="Hero Image"
+                    data-aos="fade-up"
+                    data-aos-delay="1000">
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FEATURES ================= -->
+        <section class="features">
+            <div class="container features_container">
+                <!-- Feature 1 -->
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-truck"></i>
+                    <div class="feature-text">
+                        <p>Free Shipping</p>
+                        <span>On all orders over 50$</span>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fa-brands fa-apple-pay"></i>
+                    <div class="feature-text">
+                        <p>Secure Payment</p>
+                        <span>100% Secure Payment</span>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="600">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    <div class="feature-text">
+                        <p>30 Days Return</p>
+                        <span>Easy returns & refunds</span>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="800">
+                    <i class="fa-solid fa-headset"></i>
+                    <div class="feature-text">
+                        <p>24/7 Support</p>
+                        <span>Online Support Anytime</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ================= CATEGORIES ================= -->
+        <section class="categories" id="categories">
+            <div class="container categories_container">
+                <div class="categories_header">
+                    <h2>Top Categories</h2>
+                    <a href="products.html" class="view-all-btn">View All</a>
+                </div>
+                <div class="categories_grid"></div> <!-- grid here By Js-->
+            </div>
+        </section>
+        <!-- ================= PRODUCT ================= -->
+        <section class="products" id="products">
+            <div class="container products_container">
+                <div class="products_header">
+                    <h2>Products</h2>
+                    <a href="products.html" class="view-all-btn">View All</a>
+                </div>
+                <div class="products_grid"></div> <!-- grid here By Js-->
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer id="about">
+        <div class="container footer-container">
+            <!-- Brand -->
+            <div class="footer-brand">
+                <span class="logo">
+                    Sh<span>o</span>ply.
+                </span>
+                <p>
+                    Discover the best products with exclusive
+                    offers and discounts.
+                </p>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h5>Quick Links</h5>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="products.html">Products</a></p>
+                <p><a href="#categories">Categories</a></p>
+                <p><a href="#about">About</a></p>
+            </div>
+            <!-- Support -->
+            <div class="footer-col">
+                <h5>Support</h5>
+                <p><a href="#">FAQ</a></p>
+                <p><a href="#">Shipping</a></p>
+                <p><a href="#">Returns</a></p>
+                <p><a href="#">Contact</a></p>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-col">
+                <h5>Contact Us</h5>
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    123 Street, New York
+                </p>
+                <p>📧 support@shoply.com</p>
+                <p>📞 +1 (800) 123-4567</p>
+            </div>
+        </div>
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shoply. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- ================= AOS SCRIPT ================= -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+    <!-- ================= MAIN SCRIPT ================= -->
+    <script src="main.js"></script>
+</body>
+</html>
